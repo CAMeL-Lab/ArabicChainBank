@@ -6,6 +6,16 @@ This project presents version 1.0 of the Arabic ChainBank, the first derivationa
 
 ![tree_chart.png](https://github.com/CAMeL-Lab/ArabicChainBank/blob/main/tree_chart.png)
 
+## Version 1.3
+
+The full ChainBank v1.3 dataset is available in
+[chainbank/chainbank_v1.3.csv](chainbank/chainbank_v1.3.csv).
+
+### Changes since version 1.0
+
+- [Describe the first main change.]
+- [Describe the second main change.]
+
 
 ## Data
 
