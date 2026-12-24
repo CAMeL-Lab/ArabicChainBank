@@ -15,7 +15,7 @@ The full ChainBank v1.3 dataset is available in
 
 - The Canonical and Non-canonical sataset
 - Semantic spesifications
-- Gloss genertation
+- Gloss generation
 
 
 ## Data
