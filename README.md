@@ -13,15 +13,16 @@ The full ChainBank v1.3 dataset is available in
 
 ### Changes since version 1.0
 
-- [Describe the first main change.]
-- [Describe the second main change.]
+- The Canonical and Non-canonical sataset
+- Semantic spesifications
+- Gloss genertation
 
 
 ## Data
 
 The data for this version is extracted from CamelMorph v1.0, which provides the essential morphological features required for constructing the ChainBank [lemmas](https://github.com/CAMeL-Lab/ArabicChainBank/blob/main/data/lemmas.csv). If you are only interested in replicating our experiment, you only need the data provided as a [sample](https://github.com/CAMeL-Lab/ArabicChainBank/blob/main/data/lemmas_sample.csv) under the folder data
 
-## The ChainBank
+## The ChainBank 
 
 The ChainBank introduces the alignment between the abstract network dataset and the CamelMorph dataset to construct derivational subtree for each root.  It streamlines the creation of structured derivational knowledge graphs, making it a valuable resource for linguistic analysis and computational morphology. 
 
