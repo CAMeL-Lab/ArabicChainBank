@@ -72,7 +72,14 @@ This will create a PDF file containing a graphical representation of the derivat
 
 
 ChainBank v1.3 extends the coverage of ChainBank v1.0 beyond canonical derivation. It incorporates the nominal lexicon of [camel_morph](https://github.com/CAMeL-Lab/camel_morph) and adds non-canonical relations, semantic specification relations, hypothetical verbs, and glosses for the new lemmas.
-[chainbank/chainbank_v1.3.csv](chainbank/chainbank_v1.3.csv).
+You can find the dataset of v.1.3 in this link [chainbank/chainbank_v1.3.csv](chainbank/chainbank_v1.3.csv).
+### What's new
+
+- **New lemmas:** nominal lemmas added from the CamelMorph lexicon to represent the non-canonical entries.
+- **Non-canonical relations:** The new adde relations include descriptive adjectives, unaugmented verbs' masdars, and primitive nouns.
+- **Semantic specification relations:** | Semantic specification | `sem_specs` | A relation in which a lemma acquires a more specific or distinct meaning than its parent. In v1.3, it also covers lexicalized lemmas that retain the morphological category of their source, such as masdars. | بِنَاء "constructing" → بِنَاء "a building" |
+- **Hypothetical verbs:** verbs introduced to complete chains that lack an attested verbal base.
+- **Glosses:** English glosses generated for the new lemmas using a large language model (LLM).
 ### Statistics
 
 | | v1.0 | v1.3 |
