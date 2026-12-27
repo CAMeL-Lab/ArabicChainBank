@@ -71,8 +71,21 @@ This will create a PDF file containing a graphical representation of the derivat
 ## ChainBank V1.3
 
 
-ChainBank v1.3 extends the coverage of ChainBank v1.0 beyond canonical derivation. It incorporates the nominal lexicon of CamelMorph (Khairallah et al., 2024) and adds non-canonical relations, semantic specification relations, hypothetical verbs, and glosses for the new lemmas.
+ChainBank v1.3 extends the coverage of ChainBank v1.0 beyond canonical derivation. It incorporates the nominal lexicon of [camel_morph](https://github.com/CAMeL-Lab/camel_morph) and adds non-canonical relations, semantic specification relations, hypothetical verbs, and glosses for the new lemmas.
 [chainbank/chainbank_v1.3.csv](chainbank/chainbank_v1.3.csv).
+### Statistics
+
+| | v1.0 | v1.3 |
+|---|---|---|
+| Relations | [N] | 39,531 |
+| Roots | [N] | 4,708 |
+| Lemmas | [N] | [N] |
+| Non-canonical relations | [N] | [N] |
+| Semantic specification relations | [N] | [N] |
+| Hypothetical verbs | – | [N] |
+| LLM-generated glosses | – | [N] |
+
+Overall, v1.3 contains approximately 69% more relations than v1.0
 ## License
 
 The data files accessed through the below links are licensed under a Creative Commons Attribution 4.0 International License.
