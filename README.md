@@ -1,4 +1,4 @@
-# Arabic ChainBank
+# Arabic ChainBank 
 
 ## Introduction
 
@@ -6,24 +6,11 @@ This project presents version 1.0 of the Arabic ChainBank, the first derivationa
 
 ![tree_chart.png](https://github.com/CAMeL-Lab/ArabicChainBank/blob/main/tree_chart.png)
 
-## Version 1.3
-
-The full ChainBank v1.3 dataset is available in
-[chainbank/chainbank_v1.3.csv](chainbank/chainbank_v1.3.csv).
-
-### Changes since version 1.0
-
-- 
-- The Canonical and Non-canonical dataset
-- Semantic Specifications expansion
-- Gloss generation
-
-
 ## Data
 
 The data for this version is extracted from CamelMorph v1.0, which provides the essential morphological features required for constructing the ChainBank [lemmas](https://github.com/CAMeL-Lab/ArabicChainBank/blob/main/data/lemmas.csv). If you are only interested in replicating our experiment, you only need the data provided as a [sample](https://github.com/CAMeL-Lab/ArabicChainBank/blob/main/data/lemmas_sample.csv) under the folder data
 
-## The ChainBank 
+## The ChainBank v1.0
 
 The ChainBank introduces the alignment between the abstract network dataset and the CamelMorph dataset to construct derivational subtree for each root.  It streamlines the creation of structured derivational knowledge graphs, making it a valuable resource for linguistic analysis and computational morphology. 
 
@@ -81,6 +68,11 @@ This will create a PDF file containing a graphical representation of the derivat
 
 **IMPORTANT:** It is advised not to run this on the full dataset. This process is resource heavy and will generate a huge PDF file for the full data.
 
+## ChainBank V1.3
+
+
+ChainBank v1.3 extends the coverage of ChainBank v1.0 beyond canonical derivation. It incorporates the nominal lexicon of CamelMorph (Khairallah et al., 2024) and adds non-canonical relations, semantic specification relations, hypothetical verbs, and glosses for the new lemmas.
+[chainbank/chainbank_v1.3.csv](chainbank/chainbank_v1.3.csv).
 ## License
 
 The data files accessed through the below links are licensed under a Creative Commons Attribution 4.0 International License.
