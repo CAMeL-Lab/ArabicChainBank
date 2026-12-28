@@ -80,17 +80,7 @@ You can find the dataset of v.1.3 in this link [chainbank/chainbank_v1.3.csv](ch
 * **Semantic specification relations (`sem_specs`):** Relations in which a lemma acquires a more specific or distinct meaning than its parent. In v1.3, they also cover lexicalized lemmas that retain the morphological category of their source, such as masdars (e.g., بِنَاء "constructing" → بِنَاء "a building").
 * **Hypothetical verbs:** Unattested verbs introduced to complete chains that lack an attested verbal base.
 * **Glosses:** English glosses generated for the new lemmas using a large language model (LLM).
-### Statistics
 
-| | v1.0 | v1.3 |
-|---|---|---|
-| Relations | [N] | 39,531 |
-| Roots | [N] | 4,708 |
-| Lemmas | [N] | [N] |
-| Non-canonical relations | [N] | [N] |
-| Semantic specification relations | [N] | [N] |
-| Hypothetical verbs | – | [N] |
-| LLM-generated glosses | – | [N] |
 
 Overall, v1.3 contains approximately 69% more relations than v1.0
 ## License
